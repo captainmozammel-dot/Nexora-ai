@@ -1,0 +1,3 @@
+# Copy to local.properties (never commit it)
+GEMINI_API_KEY=YOUR_API_KEY_HERE
+# sdk.dir is written automatically by Android Studio
